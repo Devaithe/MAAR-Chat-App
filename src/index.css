@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+html, body { height: 100%; margin: 0; }
+
+body{
+  background-image:url("/pattern-2.jpg");
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  height: 100vh;
+
+}
+
+.container{
+  width: 80vw;
+  height: 90vh;
+  background-color: rgba(29, 60, 63, 0.646);
+  backdrop-filter: blur(10px) saturate(180%);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.256);
+  display: flex;
+}
+
+.emptyContainer{
+  width: 80vw;
+  height: 90vh;
+  border-radius: 20px;
+  display: flex;
+
+}
+
+.loading{
+  padding: 50px;
+  font-size: 36px;
+  border-radius: 10px;
+  background-color: rgba(29, 60, 63, 0.646);
+}

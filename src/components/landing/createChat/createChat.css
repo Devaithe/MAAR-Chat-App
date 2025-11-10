@@ -1,0 +1,12 @@
+.createChat{
+
+    button{
+        padding: 10px 20px;
+        background-color: rgb(52, 170, 174) ;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+}
